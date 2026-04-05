@@ -1,13 +1,12 @@
-import { Routes } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import { Route } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import Transactions from "./pages/Transactions";
 import Insights from "./pages/Insights";
 
 const App = () => {
   return (
-    <div className="min-h-screen  text-foreground bg-background ">
+    <div className="min-h-screen bg-background font-sans text-foreground pb-12 transition-colors">
       <Navbar />
       <main>
         <Routes>
